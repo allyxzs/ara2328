@@ -14,7 +14,9 @@ Organize três galerias em torno de um ponto claro de orientação.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2328/actions).
 
